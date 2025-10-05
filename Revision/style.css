@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(223, 189, 255);
+    text-align:center;
+}
+img{
+    width:900px;
+    height: 600px;
+    margin-top:-50px;
+}
+h1{
+    font-family: "Honk", system-ui;
+    font-size: 90px; 
+}
